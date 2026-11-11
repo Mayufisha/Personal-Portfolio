@@ -1,4 +1,4 @@
-# Samuel Molla — main portfolio
+# Samuel Molla: main portfolio
 
 The main React portfolio at https://samuelmolla.dev. The Ubuntu and Kali desktop editions remain independent projects at https://ubuntu.samuelmolla.dev and https://kali.samuelmolla.dev.
 

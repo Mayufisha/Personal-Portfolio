@@ -88,7 +88,7 @@ function Card({ project, index }) {
 export default function Projects({ allProjects = false }) {
   const [filter, setFilter] = useState("All work");
   const [search, setSearch] = useState("");
-  const featuredTitles = ["ShiftTopo", "JACK — Personal Assistant", "Money Manager", "CareHub", "SkillSwap 2.0", "Job Application Tracker"];
+  const featuredTitles = ["ShiftTopo", "JACK: Personal Assistant", "Money Manager", "CareHub", "SkillSwap 2.0", "Job Application Tracker"];
   const collection = allProjects ? projects : featuredTitles.map(title => projects.find(project => project.title === title)).filter(Boolean);
   const filtered = collection.filter(
     (p) =>

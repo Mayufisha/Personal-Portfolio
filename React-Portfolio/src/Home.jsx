@@ -21,7 +21,7 @@ export default function Home() {
           </h1>
           <p className="hero-description">
             A full-stack developer bringing clean design and reliable code
-            together. I build web apps that feel simple to use—and work just as
+            together. I build web apps that feel simple to use and work just as
             well underneath.
           </p>
           <div className="hero-actions">

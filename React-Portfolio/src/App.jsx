@@ -82,7 +82,7 @@ export default function App() {
               </p>
               <div className="journey">
                 <div>
-                  <span>2019—2022</span>
+                  <span>2019 to 2022</span>
                   <strong>Self-taught foundations</strong>
                   <p>
                     HTML, CSS, JavaScript. One mobile screen and a lot of
@@ -90,7 +90,7 @@ export default function App() {
                   </p>
                 </div>
                 <div>
-                  <span>2022—2023</span>
+                  <span>2022 to 2023</span>
                   <strong>Computer science & problem-solving</strong>
                   <p>
                     Programming logic, data structures, C++, and small web
@@ -98,7 +98,7 @@ export default function App() {
                   </p>
                 </div>
                 <div>
-                  <span>2023—PRESENT</span>
+                  <span>2023 to present</span>
                   <strong>Full-stack projects & UI/UX</strong>
                   <p>
                     React, Tailwind, Python, databases, and design in Figma.

@@ -28,7 +28,7 @@ export const originalProjects = [
     ]
 },
   {
-    "title": "JACK — Personal Assistant",
+    "title": "JACK: Personal Assistant",
     "platforms": [
         "Desktop"
     ],
