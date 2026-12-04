@@ -64,11 +64,11 @@ function Contact() {
               </div>
               <div>
                 <p className="text-slate-400 text-sm">Availability</p>
-                <p>Open to opportunities and collaborations.</p>
+                <p>Open to junior developer roles and freelance projects.</p>
               </div>
               <div>
                 <p className="text-slate-400 text-sm">Response time</p>
-                <p>Typically within 24-48 hours.</p>
+                <p>Usually within one business day.</p>
               </div>
             </div>
           </div>

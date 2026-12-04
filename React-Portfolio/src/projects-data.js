@@ -8,6 +8,7 @@ export const originalProjects = [
     "role": "Full-stack Developer",
     "image": "/Images/shifttopo-preview.png",
     "alt": "ShiftTopo fictional demo dashboard",
+    "highlight": "Built end to end: hosted multi-company workspaces on PostgreSQL, two-step verification and kiosk PIN sign-in, live updates with conflict detection, nightly encrypted backups, and an automated test suite.",
     "description": "A manufacturing workforce coordination prototype for shift assignments, machine qualifications, work-order queues, break relief, absences, and handovers. Explore the fictional demo.",
     "tags": [
         "React",
@@ -28,34 +29,15 @@ export const originalProjects = [
     ]
 },
   {
-    "title": "JACK: Personal Assistant",
-    "platforms": [
-        "Desktop"
-    ],
-    "role": "Developer",
-    "image": "/Images/jack.svg",
-    "alt": "JACK personal assistant project in development",
-    "description": "A personal assistant project inspired by Jarvis, being developed to bring everyday help and intelligent interactions into one companion. Computer vision is an early research component; broader assistant features are planned.",
-    "tags": [
-        "Python",
-        "PyTorch",
-        "FastAPI",
-        "OpenCV"
-    ],
-    "links": [
-        {
-            "label": "Discuss project",
-            "href": "mailto:sambenmayu@gmail.com?subject=JACK%20project"
-        }
-    ]
-},
-  {
     title: "SkillSwap 2.0",
+    role: "Full-stack Developer",
+    highlight:
+      "Added an Express and MongoDB backend with cookie sessions, email verification, and Google and GitHub sign-in.",
     image: "/Images/skillSwap.png",
     alt: "SkillSwap 2.0 Screenshot",
     description:
-      "A peer-learning platform with profiles, skill feeds, categories, favorites, and a responsive Tailwind UI.",
-    tags: ["React", "Tailwind", "Responsive UI"],
+      "A peer-learning platform with profiles, skill feeds, categories, and favorites.",
+    tags: ["React", "Tailwind", "Express", "MongoDB", "OAuth"],
     githubRepo: "Mayufisha/SkillSwap-2.0",
     links: [
       { label: "Live Demo", href: "https://skillswap-2-0.netlify.app/" },
@@ -68,19 +50,24 @@ export const originalProjects = [
   },
   {
     title: "CareHub",
-    platforms: ["Web", "Mobile"],
+    platforms: ["Web", "Mobile", "Desktop"],
     role: "Full-stack Developer",
+    highlightLabel: "Team project:",
+    highlight:
+      "An ASP.NET Core API with JWT auth and four staff roles, an offline-first Windows app that syncs without duplicate records, and AI shift handoffs rate-limited to stay on Groq's free tier.",
     image: "/Images/carehub_logo.jpg",
     alt: "CareHub logo",
     description:
-      "A web and mobile care-facility platform for residents, medications, staff, MAR records, inventory, and AI handoffs.",
+      "A healthcare facility management system for resident care, medications, observations, and medication administration records (MAR), with a Windows desktop app, web app, mobile app, and AI clinical assistance.",
     tags: [
       "React",
       "React Native",
+      ".NET MAUI",
       ".NET 8",
       "ASP.NET Core",
       "PostgreSQL",
       "Docker",
+      "Groq AI",
     ],
     githubRepo: "Mayufisha/CareHub",
     links: [{ label: "GitHub", href: "https://github.com/Mayufisha/CareHub" }],
@@ -88,6 +75,9 @@ export const originalProjects = [
   {
     title: "Stock Broker Application",
     role: "Android/backend Developer",
+    highlightLabel: "Team project:",
+    highlight:
+      "Firebase Authentication for sign-up and login, Firestore for user, stock, and transaction data, and stock prices loaded from a web service into the app.",
     image: "/Images/StockBroker.png",
     alt: "Stock Broker Application logo",
     description:
@@ -111,6 +101,9 @@ export const originalProjects = [
   {
     title: "Money Manager",
     platforms: ["Mobile", "Desktop"],
+    role: "App Developer",
+    highlight:
+      "Every record is scoped to the signed-in user, session tokens live in the platform's secure storage, and data backs up across devices through Supabase.",
     image: "/Images/money-manager.png",
     alt: "Money Manager Screenshot",
     description:
@@ -123,6 +116,9 @@ export const originalProjects = [
   },
   {
     title: "Job Application Tracker",
+    role: "Full-stack Developer",
+    highlight:
+      "JWT auth with hashed passwords, plus a dashboard for pipeline totals, interview rate, and overdue follow-up reminders.",
     image: "/Images/Job-tracker-logo.png",
     alt: "Job Application Tracker Screenshot",
     description:

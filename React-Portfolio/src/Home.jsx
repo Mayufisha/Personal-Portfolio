@@ -3,7 +3,7 @@ export default function Home() {
     <section id="home" className="hero section-wrap">
       <div className="hero-meta">
         <span className="availability">
-          <i /> Open to opportunities & collaborations
+          <i /> Open to junior roles & freelance work
         </span>
         <span className="hero-edition">
           PERSONAL PORTFOLIO / {new Date().getFullYear()}
@@ -20,9 +20,9 @@ export default function Home() {
             <span>Solid foundations.</span>
           </h1>
           <p className="hero-description">
-            A full-stack developer bringing clean design and reliable code
-            together. I build web apps that feel simple to use and work just as
-            well underneath.
+            Full-stack developer in Metro Vancouver, BC. Open to junior web
+            developer roles and freelance React / Next.js projects. I build web
+            apps that feel simple to use and work just as well underneath.
           </p>
           <div className="hero-actions">
             <a className="button-primary" href="#projects">
@@ -47,7 +47,7 @@ export default function Home() {
             >
               LinkedIn ↗
             </a>
-            <span>React · Node · Thoughtful details</span>
+            <span>React · Next.js · Node</span>
           </div>
         </div>
         <div className="hero-visual">

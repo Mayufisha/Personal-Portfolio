@@ -37,7 +37,7 @@ export const projects = [
   ...desktopProjects,
   ...originalProjects.map((project) => ({
     ...project,
-    category: project.title.startsWith("JACK") ? "Experiments" : project.platforms?.includes("Web") && project.platforms?.includes("Mobile")
+    category: project.platforms?.includes("Web") && project.platforms?.includes("Mobile")
       ? "Web & mobile"
       : project.tags.some((t) => ["Kotlin", ".NET MAUI"].includes(t))
         ? "Mobile & desktop"
@@ -70,6 +70,11 @@ function Card({ project, index }) {
       </div>
       <h3>{project.title}</h3>
       <p>{project.description}</p>
+      {project.highlight && (
+        <p className="work-highlight">
+          <strong>{project.highlightLabel || "What I built:"}</strong> {project.highlight}
+        </p>
+      )}
       <div className="work-tags">
         {project.tags.map((tag) => (
           <span key={tag}>{tag}</span>
@@ -88,7 +93,7 @@ function Card({ project, index }) {
 export default function Projects({ allProjects = false }) {
   const [filter, setFilter] = useState("All work");
   const [search, setSearch] = useState("");
-  const featuredTitles = ["ShiftTopo", "JACK: Personal Assistant", "Money Manager", "CareHub", "SkillSwap 2.0", "Job Application Tracker"];
+  const featuredTitles = ["ShiftTopo", "Stock Broker Application", "Money Manager", "CareHub", "SkillSwap 2.0", "Job Application Tracker"];
   const collection = allProjects ? projects : featuredTitles.map(title => projects.find(project => project.title === title)).filter(Boolean);
   const filtered = collection.filter(
     (p) =>

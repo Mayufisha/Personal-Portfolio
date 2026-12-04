@@ -138,7 +138,15 @@ export default function App() {
                 number: "01",
                 title: "Interfaces",
                 description: "Clean, responsive, and easy to navigate.",
-                items: ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
+                items: [
+                  "React",
+                  "Next.js",
+                  "TypeScript",
+                  "JavaScript",
+                  "HTML",
+                  "CSS",
+                  "Tailwind CSS",
+                ],
               },
               {
                 number: "02",
